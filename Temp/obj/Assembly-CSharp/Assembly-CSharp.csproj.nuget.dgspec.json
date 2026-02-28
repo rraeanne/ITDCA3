@@ -1,0 +1,580 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Assembly-CSharp.csproj": {}
+  },
+  "projects": {
+    "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Assembly-CSharp.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Assembly-CSharp.csproj",
+        "projectName": "Assembly-CSharp",
+        "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Assembly-CSharp.csproj",
+        "packagesPath": "C:\\Users\\raean\\.nuget\\packages\\",
+        "outputPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Temp\\obj\\Assembly-CSharp\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\raean\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Hands.Samples.VisualizerSample.csproj": {
+                "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Hands.Samples.VisualizerSample.csproj"
+              },
+              "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.Hands.csproj": {
+                "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.Hands.csproj"
+              },
+              "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.Hands.Editor.csproj": {
+                "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.Hands.Editor.csproj"
+              },
+              "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator.csproj": {
+                "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator.csproj"
+              },
+              "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator.Editor.csproj": {
+                "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator.Editor.csproj"
+              },
+              "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.csproj": {
+                "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.csproj"
+              },
+              "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.Editor.csproj": {
+                "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.Editor.csproj"
+              },
+              "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.StarterAssets.csproj": {
+                "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.StarterAssets.csproj"
+              },
+              "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor.csproj": {
+                "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Hands.Samples.VisualizerSample.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Hands.Samples.VisualizerSample.csproj",
+        "projectName": "Unity.XR.Hands.Samples.VisualizerSample",
+        "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Hands.Samples.VisualizerSample.csproj",
+        "packagesPath": "C:\\Users\\raean\\.nuget\\packages\\",
+        "outputPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Temp\\obj\\Unity.XR.Hands.Samples.VisualizerSample\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\raean\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.Hands.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.Hands.csproj",
+        "projectName": "Unity.XR.Interaction.Toolkit.Samples.Hands",
+        "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.Hands.csproj",
+        "packagesPath": "C:\\Users\\raean\\.nuget\\packages\\",
+        "outputPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Temp\\obj\\Unity.XR.Interaction.Toolkit.Samples.Hands\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\raean\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.Hands.Editor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.Hands.Editor.csproj",
+        "projectName": "Unity.XR.Interaction.Toolkit.Samples.Hands.Editor",
+        "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.Hands.Editor.csproj",
+        "packagesPath": "C:\\Users\\raean\\.nuget\\packages\\",
+        "outputPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Temp\\obj\\Unity.XR.Interaction.Toolkit.Samples.Hands.Editor\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\raean\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator.csproj",
+        "projectName": "Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator",
+        "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator.csproj",
+        "packagesPath": "C:\\Users\\raean\\.nuget\\packages\\",
+        "outputPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Temp\\obj\\Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\raean\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator.Editor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator.Editor.csproj",
+        "projectName": "Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator.Editor",
+        "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator.Editor.csproj",
+        "packagesPath": "C:\\Users\\raean\\.nuget\\packages\\",
+        "outputPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Temp\\obj\\Unity.XR.Interaction.Toolkit.Samples.InteractionSimulator.Editor\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\raean\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.csproj",
+        "projectName": "Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard",
+        "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.csproj",
+        "packagesPath": "C:\\Users\\raean\\.nuget\\packages\\",
+        "outputPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Temp\\obj\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\raean\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.Editor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.Editor.csproj",
+        "projectName": "Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.Editor",
+        "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.Editor.csproj",
+        "packagesPath": "C:\\Users\\raean\\.nuget\\packages\\",
+        "outputPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Temp\\obj\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.Editor\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\raean\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.csproj": {
+                "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.SpatialKeyboard.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.StarterAssets.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.StarterAssets.csproj",
+        "projectName": "Unity.XR.Interaction.Toolkit.Samples.StarterAssets",
+        "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.StarterAssets.csproj",
+        "packagesPath": "C:\\Users\\raean\\.nuget\\packages\\",
+        "outputPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Temp\\obj\\Unity.XR.Interaction.Toolkit.Samples.StarterAssets\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\raean\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor.csproj",
+        "projectName": "Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor",
+        "projectPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor.csproj",
+        "packagesPath": "C:\\Users\\raean\\.nuget\\packages\\",
+        "outputPath": "C:\\Work\\School One Drive\\OneDrive - Ngee Ann Polytechnic\\y2 sem 2\\ITDQUIZ\\ITDCA3\\Temp\\obj\\Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\raean\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
